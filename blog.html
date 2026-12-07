@@ -130,6 +130,7 @@
       <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
       <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
       <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
       <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
     </svg>
     <!-- /include:icons -->
@@ -258,10 +259,16 @@
           <p class="eyebrow eyebrow--center">Contact</p>
           <h2 class="cta__title" id="cta-title">Un projet web <em>à concrétiser&nbsp;?</em></h2>
           <p class="cta__text">Décrivez votre besoin en quelques lignes. Je vous réponds rapidement.</p>
-          <a class="btn btn--primary" href="contact.html">
-            Parler de mon projet
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-          </a>
+          <div class="cta__actions">
+            <a class="btn btn--primary" href="contact.html">
+              Parler de mon projet
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="plaquette-codelia.pdf" download type="application/pdf">
+              Télécharger la plaquette (PDF)
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            </a>
+          </div>
         </div>
       </section>
       <!-- /include:cta -->

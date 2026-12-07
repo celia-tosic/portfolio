@@ -28,6 +28,7 @@ $files = @(
     "images/apple-touch-icon.png", "images/android-chrome-192x192.png", "images/android-chrome-512x512.png",
     "site.webmanifest",
     "llms.txt",
+    "plaquette-codelia.pdf",
     ".htaccess"
 )
 # Articles du blog : tous les fichiers blog-*.html, sans avoir a les lister
